@@ -1,16 +1,27 @@
-# React + Vite
+# TodoList ReactJS 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully functional Todo List application built with ReactJS, featuring local storage persistence and complete CRUD operations.
 
-Currently, two official plugins are available:
+## Features 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> Add new todos
+> Edit existing todos
+> Delete todos
+> Mark todos as completed
+> Local Storage — todos persist after page refresh
+> React Context API for global state management
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ReactJS
+- Context API
+- Tailwind CSS
+- Local Storage
 
-## Expanding the ESLint configuration
+## What I Learned
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React Context API
+- State management across components
+- Local Storage integration
+- CRUD operations in React
+- Props and component communication
